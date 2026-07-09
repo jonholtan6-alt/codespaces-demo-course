@@ -1,12 +1,12 @@
 name: 01 - Building Blocks
 
-On:
-  Push: 
-  Workflow_dispatch:
-
-  jobs: 
+on:
+  push: 
+  workflow_dispatch:
+  
+jobs: 
     echo-hello:
-    runs-on : ubuntu-latest
+      runs-on : ubuntu-latest
 
     steps: 
       - name: Say hello
@@ -14,11 +14,11 @@ On:
     
     echo-goodbye:
       runs-on: ubuntu-latest
-      Steps:
+
+      steps:
       - name: Failed Steps
         run: | 
           echo "I will fail"  
           exit 1
       - name: Say goodbye
         run: echo "goodbye"
-        
